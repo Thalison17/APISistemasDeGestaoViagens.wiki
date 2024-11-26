@@ -1,0 +1,3 @@
+#Objetivo Estratégico do Projeto
+
+O Sistema de Gestão de Viagens foi concebido para solucionar desafios enfrentados tanto por clientes quanto por gestores de agências de viagem, promovendo maior eficiência, praticidade e satisfação. O objetivo estratégico é proporcionar uma transformação digital completa no setor de viagens, automatizando processos e otimizando a experiência de uso para todos os envolvidos.
