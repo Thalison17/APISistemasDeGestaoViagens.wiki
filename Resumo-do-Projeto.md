@@ -1,5 +1,3 @@
-# Resumo do Projeto
-
 O Sistema de Gestão de Viagens foi desenvolvido para atender às necessidades de controle e organização de viagens. Ele abrange funcionalidades para gerenciar:
 
 - **Clientes**: Cadastro com informações detalhadas (nome, CPF, endereço, e-mail, telefone).
